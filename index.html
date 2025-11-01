@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Shoes Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>3D Shoes Store</h1>
+    <div id="shoe-container"></div>
+    <div class="buttons">
+        <button onclick="loadShoe('shoe1.glb')">Shoe 1</button>
+        <button onclick="loadShoe('shoe2.glb')">Shoe 2</button>
+        <button onclick="loadShoe('shoe3.glb')">Shoe 3</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
